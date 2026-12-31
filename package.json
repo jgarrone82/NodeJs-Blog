@@ -16,11 +16,18 @@
     "brace-expansion": "^5.0.8",
     "deepmerge-ts": "^8.0.2",
     "effect": "^3.22.1",
-    "jest": {
+    "@jest/reporters": {
+      "glob": "^15.0.14"
+    },
+    "jest-config": {
+      "glob": "^15.0.14"
+    },
+    "jest-runtime": {
+      "glob": "^15.0.14"
+    },
+    "test-exclude": {
       "glob": "^15.0.14",
-      "test-exclude": {
-        "minimatch": "^11.0.8"
-      }
+      "minimatch": "^11.0.8"
     }
   },
   "dependencies": {
@@ -52,7 +59,7 @@
     "@tailwindcss/cli": "^4.2.2",
     "cheerio": "^1.2.0",
     "concurrently": "^10.0.3",
-    "jest": "^30.5.2",
+    "jest": "^30.3.0",
     "supertest": "^7.2.2",
     "tailwindcss": "^4.2.2"
   },
